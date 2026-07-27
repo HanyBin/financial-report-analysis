@@ -128,5 +128,5 @@ jupyter notebook notebooks/financial_analysis.ipynb
 
 Проект создан как часть портфолио для позиции Data Analyst.
 
-Если проект полезен — поставь ⭐ на GitHub!
+
 """)
